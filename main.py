@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = "By the end of 2027, agents will ship better everyday apps than humans, because they'll run 10,000 dull A/B tests while humans are still defending their favorite button."
+ENTRY = "By the end of 2027, humans will still ship better everyday apps, because agents optimize the metric you gave them while humans notice the metric was wrong."
 
 
 def _write(directory):
